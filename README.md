@@ -1,4 +1,4 @@
-# Awesome Computational Linguistics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome Computational Linguistics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -79,11 +79,11 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 
 ## Related Awesome Lists
 
-- [Awesome NLP](https://github.com/awesomelistsio/awesome-nlp)
-- [Awesome Linguistics](https://github.com/awesomelistsio/awesome-linguistics)
-- [Awesome Language Learning](https://github.com/awesomelistsio/awesome-language-learning)
-- [Awesome Speech Recognition](https://github.com/awesomelistsio/awesome-speech-recognition)
-- [Awesome Hugging Face](https://github.com/awesomelistsio/awesome-huggingface)
+- [Awesome NLP](https://github.com/brandonhimpfen/awesome-nlp)
+- [Awesome Linguistics](https://github.com/brandonhimpfen/awesome-linguistics)
+- [Awesome Language Learning](https://github.com/brandonhimpfen/awesome-language-learning)
+- [Awesome Speech Recognition](https://github.com/brandonhimpfen/awesome-speech-recognition)
+- [Awesome Hugging Face](https://github.com/brandonhimpfen/awesome-huggingface)
   
 ## Contribute
 
