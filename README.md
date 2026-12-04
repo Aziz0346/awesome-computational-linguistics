@@ -58,6 +58,7 @@ Computational linguistics is an interdisciplinary field concerned with the compu
 - [Project Gutenberg](https://www.gutenberg.org/) – Public domain books ideal for NLP.
 - [Common Crawl](https://commoncrawl.org/) – Massive web crawl dataset useful for language modeling.
 - [Tatoeba](https://tatoeba.org/) – Multilingual sentence and translation corpus.
+- [Pushto Dictionary Sample Dataset](https://doi.org/10.5281/zenodo.24692597) – CC BY 4.0 sample of a Pashto lexicon (headwords, senses, IPA) from PushtoDictionary.com, a free-to-read Pashto–English/Urdu dictionary.
 
 ## Tools & Platforms
 
